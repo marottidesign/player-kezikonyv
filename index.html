@@ -1,0 +1,720 @@
+<!doctype html>
+<html lang="hu">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Player kommunikációs kézikönyv</title>
+<meta name="claude:search" content="Belső javaslat a Player férfimagazin kommunikációs kézikönyvére és 2027-es irányára, Player-arculattal: sötét szilva sávok, narancsvörös P-pajzs, Space Grotesk betűk. Végiglapozható fejezetekben mutatja a márkaidentitást, a hangnemet, a célcsoportot, a hat tartalmi pillért, a social és szponzorált kommunikáció szabályait és a portfólió-szerepeket. Olyan, mint egy brand book vagy márkakézikönyv weboldalként.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="robots" content="noindex, nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=IBM+Plex+Sans+Condensed:wght@500;600&family=Cinzel:wght@500;700&family=DM+Serif+Display&display=swap" rel="stylesheet">
+<style>
+:root{
+  color-scheme:light;
+  --bg:#E8E4E4;--bg2:#DDD7D8;--card:#F7F4F4;--ink:#120419;--muted:#4A3F4F;--steel:#6E6273;
+  --line:#CFC7CA;--line2:#DCD5D7;
+  --night:#120419;--plum:#2B2130;--slate:#323544;--lav:#B6A3BD;--sea:#A1BABF;--wine:#8D194F;
+  --red:#FF3900;--red2:#D63000;--coral:#DE5B5D;
+  --on-dark:#F3EEF2;--on-dark2:#C9BCCB;
+  --maxw:1040px;
+  --sans:"Space Grotesk",system-ui,sans-serif;
+  --cond:"IBM Plex Sans Condensed","Arial Narrow",sans-serif;
+  --title:"Columbia Titling","columbia","Cinzel",Georgia,serif;
+  --display:"Encorpada Classic","DM Serif Display",Georgia,serif;
+  --old:"Times New Roman",Times,serif;
+  --fs-s:13px;--fs-m:17px;--fs-l:22px;--fs-xl:clamp(30px,4vw,40px);--fs-hero:clamp(36px,5.6vw,60px);
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){
+  color-scheme:dark;--bg:#170A1F;--bg2:#1F1228;--card:#241830;--ink:#F3EEF2;--muted:#CBBFCE;--steel:#A497A9;--line:#3A2D44;--line2:#2F2338;--red:#FF4A14}}
+:root[data-theme=dark]{color-scheme:dark;--bg:#170A1F;--bg2:#1F1228;--card:#241830;--ink:#F3EEF2;--muted:#CBBFCE;--steel:#A497A9;--line:#3A2D44;--line2:#2F2338;--red:#FF4A14}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:120px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:var(--fs-m)/1.6 var(--sans);-webkit-font-smoothing:antialiased;overflow-x:clip}
+body::before{content:"";position:fixed;left:0;right:0;top:0;height:env(safe-area-inset-top,0px);background:var(--night);z-index:40}
+.wrap{max-width:calc(var(--maxw) + 2*max(5vw,16px));margin:0 auto;padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+h1,h2,h3{font-family:var(--sans);font-weight:700;letter-spacing:-.02em;line-height:1.08;margin:0}
+p{margin:0 0 1em}
+strong,b{font-weight:700}
+.eyebrow{font-family:var(--title);font-size:var(--fs-s);letter-spacing:.08em;color:var(--steel);font-weight:500}
+.k{font-family:var(--cond);font-size:var(--fs-s);letter-spacing:.08em;text-transform:uppercase;color:var(--red);font-weight:600}
+
+/* topbar */
+.topbar{position:sticky;top:env(safe-area-inset-top,0px);z-index:30;background:var(--night);color:#fff;border-top:4px solid var(--red)}
+.topbar .bar{display:flex;justify-content:space-between;align-items:center;gap:16px;height:64px}
+.logo{display:block;height:34px;width:auto;color:#fff}
+.tag-cta{font-family:var(--cond);font-size:var(--fs-s);letter-spacing:.06em;text-transform:uppercase;font-weight:600;color:#fff;text-decoration:none;border:1px solid rgba(255,255,255,.35);padding:9px 16px;border-radius:2px;white-space:nowrap}
+.tag-cta:hover,.tag-cta:focus-visible{background:var(--red);border-color:var(--red)}
+.toc{border-top:1px dashed rgba(255,255,255,.16)}
+.toc-track{display:flex;gap:2px;overflow-x:auto;scrollbar-width:none;padding:6px 0}
+.toc-track::-webkit-scrollbar{display:none}
+.toc a{flex:none;font-family:var(--cond);font-size:var(--fs-s);letter-spacing:.06em;text-transform:uppercase;font-weight:600;color:#CFC3D3;text-decoration:none;padding:8px 11px;border-radius:2px;white-space:nowrap}
+.toc a b{color:var(--red);margin-right:6px}
+.toc a:hover{color:#fff}
+.toc a.active{background:#fff;color:var(--night)}
+
+/* hero */
+.hero{background:var(--night);color:var(--on-dark);padding-block:56px 64px;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;inset:auto 0 0 0;height:40%;background:linear-gradient(180deg,transparent,rgba(43,33,48,.7));pointer-events:none}
+.hero .grid2{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:40px;align-items:center;position:relative;z-index:1}
+.hero .eyebrow{color:var(--lav);margin-bottom:22px}
+.hero h1{font-size:var(--fs-hero);line-height:1.04;color:#fff}
+.hero h1 em{font-style:normal;color:var(--red)}
+.hero .lede{color:var(--on-dark2);margin-top:22px;max-width:34em}
+.art{width:100%;height:auto;display:block}
+.meta{display:flex;flex-wrap:wrap;gap:14px 30px;margin-top:34px;padding-top:20px;border-top:1px solid rgba(255,255,255,.14);font-family:var(--cond);font-size:var(--fs-s);color:var(--lav);position:relative;z-index:1}
+.meta b{display:block;color:#fff;font-weight:600;font-size:15px;margin-top:2px}
+.statstrip{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));margin-top:30px;background:var(--plum);position:relative;z-index:1}
+.statstrip .s{padding:18px 20px;border-right:1px solid rgba(255,255,255,.08)}
+.statstrip .s:last-child{border-right:0}
+.statstrip .n{font-family:var(--sans);font-weight:700;font-size:34px;line-height:1;color:#fff}
+.statstrip .hot .n{color:var(--red)}
+.statstrip .l{font-family:var(--cond);font-size:var(--fs-s);color:var(--lav);margin-top:8px;line-height:1.35}
+
+/* sections */
+section{padding-block:clamp(44px,6vw,72px)}
+.sec-head{display:flex;align-items:baseline;gap:16px;margin-bottom:22px}
+.sec-head .num{font-family:var(--title);font-weight:700;font-size:20px;color:var(--red)}
+.sec-head h2{font-size:var(--fs-xl)}
+.lead-p{color:var(--muted);max-width:38em}
+.divider{height:1px;background:var(--line);border:0;margin:0}
+.note{font-family:var(--cond);font-size:14px;color:var(--steel);line-height:1.6;margin-top:18px}
+.note span{color:var(--red);font-weight:600}
+
+/* letter */
+.letter{background:var(--card);border-left:6px solid var(--red);padding:clamp(26px,4vw,44px)}
+.letter .sig{font-family:var(--display);font-size:28px;margin-top:8px;line-height:1.1}
+.letter .sigsub{font-family:var(--cond);font-size:var(--fs-s);letter-spacing:.06em;text-transform:uppercase;color:var(--steel);margin-top:4px;font-weight:600}
+
+/* dark block */
+.dark{background:var(--night);color:var(--on-dark);padding:clamp(28px,5vw,54px);position:relative;overflow:hidden}
+.dark .eyebrow{color:var(--lav)}
+.dark p{color:var(--on-dark2)}
+.dark strong{color:#fff}
+.dark .big{font-family:var(--display);font-size:clamp(28px,3.8vw,42px);line-height:1.14;color:#fff;margin:14px 0 .7em;max-width:22em}
+.dark .big em{font-style:normal;color:var(--red)}
+.dark .shield-bg{position:absolute;right:-50px;bottom:-60px;width:240px;opacity:.1;pointer-events:none}
+.dark .big,.dark .eyebrow{position:relative}
+.cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px;margin-top:22px;position:relative}
+.cols h3{color:#fff;font-size:var(--fs-l);margin-bottom:6px}
+.cols p{margin:0}
+
+/* cards */
+.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:28px}
+.card{background:var(--card);padding:26px 26px 24px;position:relative}
+.card h3{font-size:var(--fs-l);margin:8px 0 8px}
+.card p{color:var(--muted);margin:0}
+.card.hot{background:var(--red);color:#fff}
+.card.hot .k{color:#fff;opacity:.85}
+.card.hot p{color:#FFE9E1}
+
+/* traits */
+.traits{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:var(--line);margin-top:28px;border:1px solid var(--line)}
+.trait{background:var(--card);padding:20px 20px 22px}
+.trait .t{font-weight:700;font-size:20px;letter-spacing:-.01em}
+.trait p{color:var(--muted);margin:6px 0 0;font-size:15px;line-height:1.5}
+.trait .i{font-family:var(--title);font-weight:700;color:var(--red);font-size:14px}
+.notbut{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:22px}
+.nb{background:var(--night);color:#fff;padding:20px 20px 18px}
+.nb .yes{font-family:var(--display);font-size:26px;line-height:1.1}
+.nb .no{font-family:var(--cond);font-size:15px;color:var(--lav);margin-top:8px}
+.nb .no s{text-decoration-color:var(--red);text-decoration-thickness:2px}
+
+/* audience */
+.aud{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:34px;align-items:center;margin-top:28px;background:var(--card);padding:clamp(22px,3.5vw,36px)}
+.aud ul{list-style:none;margin:0;padding:0}
+.aud li{position:relative;padding:0 0 12px 26px;color:var(--muted)}
+.aud li:last-child{padding-bottom:0}
+.aud li::before{content:"";position:absolute;left:0;top:8px;width:11px;height:11px;background:var(--red);clip-path:polygon(0 0,100% 0,100% 70%,50% 100%,0 70%)}
+.aud li b{color:var(--ink)}
+.dots{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:6px}
+.dots i{display:block;aspect-ratio:1;border-radius:50%;background:var(--slate)}
+.dots i.f{background:var(--lav)}
+.dots i.r{background:var(--red)}
+.legend{font-family:var(--cond);font-size:14px;color:var(--steel);margin-top:12px}
+
+/* pillars */
+.pillars{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:28px}
+.pil{position:relative;color:#fff;padding:22px 22px 24px;min-height:220px;display:flex;flex-direction:column;justify-content:flex-end;overflow:hidden}
+.pil svg{position:absolute;right:-10px;top:-6px;width:150px;height:auto;opacity:.9}
+.pil .nav{font-family:var(--cond);font-size:var(--fs-s);letter-spacing:.08em;text-transform:uppercase;font-weight:600;opacity:.8}
+.pil h3{font-size:26px;margin:6px 0 8px;position:relative}
+.pil p{margin:0;font-size:15px;line-height:1.5;opacity:.92;position:relative}
+
+/* language */
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px}
+.chip{font-family:var(--cond);font-weight:600;font-size:15px;background:var(--card);border:1px solid var(--line);padding:7px 13px;border-radius:2px}
+.chip b{color:var(--red)}
+.vs{margin-top:28px;border:1px solid var(--line)}
+.vs .row{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);border-bottom:1px solid var(--line2)}
+.vs .row:last-child{border-bottom:0}
+.vs .row>div{padding:16px 22px}
+.vs .head{background:var(--night);color:#fff;font-family:var(--cond);font-size:var(--fs-s);letter-spacing:.08em;text-transform:uppercase;font-weight:600}
+.vs .head>div{padding-block:11px}
+.vs .head .pl{color:var(--red)}
+.vs .yes{background:var(--card);font-weight:700;font-size:18px;line-height:1.35}
+.vs .yes::before{content:"✓ ";color:var(--red)}
+.vs .old{font-family:var(--old);font-size:18px;color:var(--steel);background:var(--bg2)}
+.vs .old::before{content:"× ";font-family:var(--sans);color:var(--steel)}
+
+/* platforms */
+.route{position:relative;padding-left:46px;margin-top:30px}
+.route::before{content:"";position:absolute;left:13px;top:8px;bottom:8px;width:3px;background:linear-gradient(var(--red),var(--lav))}
+.stop{position:relative;padding:0 0 26px}
+.stop:last-child{padding-bottom:0}
+.stop::before{content:"";position:absolute;left:-40px;top:5px;width:15px;height:15px;background:var(--red);clip-path:polygon(0 0,100% 0,100% 70%,50% 100%,0 70%)}
+.stop .wp{font-family:var(--cond);font-size:var(--fs-s);letter-spacing:.08em;text-transform:uppercase;color:var(--steel);font-weight:600}
+.stop h3{font-size:var(--fs-l);margin:2px 0 4px}
+.stop p{color:var(--muted);margin:0}
+.video{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:0;margin-top:34px;background:var(--card)}
+.video .clock{background:var(--red);color:#fff;padding:28px;display:flex;flex-direction:column;justify-content:space-between;gap:20px}
+.video .clock .n{font-family:var(--sans);font-weight:700;font-size:clamp(70px,10vw,120px);line-height:.9;letter-spacing:-.04em}
+.video .clock .n small{font-size:.32em;letter-spacing:0;margin-left:6px}
+.video .clock p{margin:0;color:#FFE9E1}
+.video ol{list-style:none;counter-reset:v;margin:0;padding:24px 28px}
+.video li{counter-increment:v;position:relative;padding:0 0 13px 40px;color:var(--muted)}
+.video li:last-child{padding-bottom:0}
+.video li::before{content:counter(v);position:absolute;left:0;top:0;width:26px;height:26px;background:var(--night);color:#fff;font-weight:700;font-size:14px;display:flex;align-items:center;justify-content:center}
+.video li b{color:var(--ink)}
+
+/* sponsored */
+.shield{border:2px solid var(--red);background:var(--card);padding:clamp(22px,3.5vw,36px);display:grid;grid-template-columns:110px minmax(0,1fr);gap:28px;align-items:start}
+.seal{width:104px;height:120px;position:relative}
+.seal svg{width:100%;height:100%}
+.shield h3{font-size:var(--fs-l);margin-bottom:8px}
+.shield .intro{color:var(--muted)}
+.shield ul{list-style:none;margin:16px 0 0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 26px}
+.shield li{color:var(--muted);padding-left:26px;position:relative}
+.shield li::before{content:"✓";position:absolute;left:0;top:0;color:var(--red);font-weight:700}
+.shield li b{color:var(--ink);display:block}
+.quote{font-family:var(--display);font-size:clamp(24px,3vw,32px);line-height:1.2;margin:28px 0 0;padding-left:22px;border-left:4px solid var(--red);max-width:28em}
+
+/* visual */
+.two{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:14px;margin-top:28px}
+.box{background:var(--card);padding:24px 26px}
+.box h4{font-family:var(--cond);font-size:var(--fs-s);letter-spacing:.08em;text-transform:uppercase;margin:0 0 12px;font-weight:600;color:var(--red)}
+.box ul{margin:0;padding:0;list-style:none}
+.box li{padding:7px 0;border-bottom:1px dashed var(--line);color:var(--muted)}
+.box li:last-child{border-bottom:0}
+.box.neg{background:var(--night);color:#fff}
+.box.neg h4{color:var(--lav)}
+.box.neg li{color:var(--on-dark2);border-color:rgba(255,255,255,.12);font-family:var(--old);font-size:18px}
+
+/* portfolio */
+.angle{margin-top:28px;background:var(--card);padding:clamp(20px,3vw,32px)}
+.angle svg{width:100%;height:auto;display:block}
+.brands{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:14px}
+.brand{padding:22px 24px;background:var(--card)}
+.brand .nm{font-weight:700;font-size:24px;letter-spacing:-.02em}
+.brand .ch{font-family:var(--cond);font-size:15px;color:var(--steel);margin-top:4px}
+.brand p{color:var(--muted);margin:12px 0 0}
+.brand.me{background:var(--night);color:#fff}
+.brand.me .ch{color:var(--lav)}
+.brand.me p{color:var(--on-dark2)}
+.brand.me .nm{color:var(--red)}
+.brand .car{display:none;font-family:var(--cond);font-size:15px;margin-top:14px;padding-top:12px;border-top:1px dashed var(--line);color:var(--steel)}
+.brand .car b{color:var(--ink);font-weight:600}
+.brand.me .car{border-color:rgba(255,255,255,.15);color:var(--lav)}
+.brand.me .car b{color:#fff}
+
+/* rules */
+.rules{list-style:none;counter-reset:r;margin:28px 0 0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line)}
+.rules li{counter-increment:r;background:var(--card);padding:20px 22px 20px 64px;position:relative;font-weight:500;font-size:18px;line-height:1.4}
+.rules li::before{content:counter(r);position:absolute;left:20px;top:16px;font-family:var(--title);font-weight:700;font-size:28px;color:var(--red);line-height:1}
+.rules li.wide{grid-column:1/-1;background:var(--night);color:#fff}
+
+/* 2027 */
+.levers{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:rgba(255,255,255,.1);margin-top:26px;position:relative}
+.lever{background:var(--plum);padding:20px}
+.lever .k{color:var(--red)}
+.lever h3{color:#fff;font-size:19px;margin:8px 0 6px}
+.lever p{font-size:15px;line-height:1.5;margin:0}
+.shift{display:flex;align-items:center;gap:16px;flex-wrap:wrap;margin-top:8px;position:relative}
+.shift .from,.shift .to{font-family:var(--cond);font-weight:600;font-size:16px;padding:10px 16px}
+.shift .from{border:1px solid rgba(255,255,255,.3);color:var(--on-dark2)}
+.shift .to{background:var(--red);color:#fff}
+.shift .ar{color:var(--red);font-size:26px;font-weight:700}
+
+/* steps */
+.steps{counter-reset:st;list-style:none;padding:0;margin:0}
+.steps>li{position:relative;padding:0 0 24px 56px;counter-increment:st}
+.steps>li::before{content:counter(st);position:absolute;left:0;top:-2px;width:36px;height:40px;background:var(--red);color:#fff;font-weight:700;display:flex;align-items:center;justify-content:center;clip-path:polygon(0 0,100% 0,100% 72%,50% 100%,0 72%);padding-bottom:6px}
+.steps p{color:var(--muted);margin:6px 0 0}
+.closing{margin-top:20px;display:flex;flex-wrap:wrap;gap:16px;align-items:center}
+.btn{display:inline-flex;align-items:center;min-height:48px;background:var(--red);color:#fff;text-decoration:none;font-weight:700;padding:12px 26px;border-radius:2px}
+.btn:hover,.btn:focus-visible{background:var(--red2)}
+.contact{font-family:var(--cond);font-size:15px;color:var(--muted)}
+
+footer{background:var(--night);color:var(--lav);padding-block:34px 48px;margin-top:20px}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px;align-items:center}
+footer .fn{font-family:var(--cond);font-size:var(--fs-s);letter-spacing:.08em;text-transform:uppercase;font-weight:600}
+.totop{position:fixed;right:max(18px,env(safe-area-inset-right,0px));bottom:calc(18px + env(safe-area-inset-bottom,0px));width:48px;height:48px;background:var(--red);color:#fff;border:0;cursor:pointer;display:flex;align-items:center;justify-content:center;opacity:0;pointer-events:none;transition:opacity .25s;z-index:30;clip-path:polygon(0 0,100% 0,100% 78%,50% 100%,0 78%)}
+.totop.show{opacity:1;pointer-events:auto}
+.totop svg{width:18px;height:18px;margin-top:-4px}
+a:focus-visible,button:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+
+@media (max-width:880px){
+  .hero .grid2{grid-template-columns:1fr}
+  .hero .art{max-width:440px;margin:0 auto}
+  .statstrip{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .statstrip .s{border-bottom:1px solid rgba(255,255,255,.08)}
+  .traits,.notbut,.levers{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .pillars{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (max-width:640px){
+  :root{--fs-m:16px;--fs-l:20px}
+  html{scroll-padding-top:128px}
+  .tag-cta{display:none}
+  .topbar .bar{height:56px}
+  .logo{height:28px}
+  .toc a{min-height:44px;display:flex;align-items:center;padding:0 12px}
+  section{padding-block:40px}
+  .sec-head{gap:10px;margin-bottom:14px}
+  .sec-head .num{font-size:16px}
+  .hero{padding-block:32px 40px}
+  .hero .grid2{gap:24px}
+  .hero .lede{margin-top:16px}
+  .meta{display:grid;grid-template-columns:1fr 1fr;gap:14px 16px;margin-top:24px}
+  .statstrip{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .statstrip .s:last-child{grid-column:1/-1}
+  .statstrip .s{padding:14px 16px}
+  .statstrip .n{font-size:28px}
+  .letter{border-left-width:4px}
+  .card,.box,.brand{padding:20px}
+  .trait{padding:16px 14px}
+  .trait .t{font-size:18px}
+  .trait p{font-size:14px}
+  .pil{min-height:0;padding:20px;padding-top:64px}
+  .pil svg{width:110px}
+  .vs .row>div{padding:14px 16px}
+  .vs .yes,.vs .old{font-size:16px}
+  .vs .old{padding-top:0!important;border-top:0}
+  .vs .row{background:var(--bg2)}
+  .route{padding-left:38px}
+  .stop::before{left:-34px}
+  .route::before{left:10px}
+  .video .clock{padding:22px}
+  .video .clock .n{font-size:72px}
+  .video ol{padding:20px}
+  .shield{gap:16px}
+  .shield ul{gap:10px}
+  .quote{font-size:22px;padding-left:16px}
+  .angle{display:none}
+  .brand .car{display:block}
+  .rules li{padding:16px 16px 16px 52px;font-size:16px}
+  .rules li::before{left:16px;top:14px;font-size:24px}
+  .shift{gap:10px}
+  .shift .ar{transform:rotate(90deg)}
+  .shift .from,.shift .to{width:100%;text-align:center}
+  .shift{flex-direction:column;align-items:stretch}
+  .shift .ar{align-self:center;line-height:1}
+  .steps>li{padding-left:50px}
+  .closing{flex-direction:column;align-items:stretch}
+  .btn{justify-content:center}
+  footer .wrap{flex-direction:column;align-items:flex-start}
+  .three,.cols,.aud,.video,.shield,.shield ul,.two,.brands,.rules,.pillars,.notbut{grid-template-columns:1fr}
+  .traits{grid-template-columns:1fr 1fr}
+  .vs .row{grid-template-columns:1fr}
+  .vs .head{display:none}
+  .levers{grid-template-columns:1fr}
+  .rules li.wide{grid-column:auto}
+  .seal{width:80px;height:92px}
+}
+@media print{
+  .topbar{position:static}.toc,.totop,.tag-cta,.btn{display:none!important}
+  .hero,.dark,.nb,.pil,.card.hot,.video .clock,.box.neg,.brand.me,.rules li.wide,.vs .head,.statstrip,footer{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  section{padding-block:22px}.card,.trait,.pil,.stop,.box,.brand,.rules li,.shield,.letter{break-inside:avoid}
+}
+</style>
+
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="pshield" viewBox="0 0 57 60">
+      <polygon fill="#FF3900" points="53.9 0 28.3 .064 3.0 0 .626 2.4 0 43.2 28.4 60 57 43.2 56.3 2.4"/>
+      <path fill="#FFF" fill-rule="evenodd" d="M33.1,21.3 C33.1,18.6 32.9,18.2 31.3,18.2 L30.8,18.2 C30.1,18.2 29.2,18.4 28.4,18.8 L28.4,25.5 C29.3,25.8 30.0,26 30.8,26 L31.3,26 C32.9,26 33.1,25.5 33.1,22.5 L33.1,21.3 Z M35.4,12 C38.6,12 41,14.2 41,19.7 L41,26.5 C41,30.9 38.2,32.9 35.0,32.9 L34.5,32.9 C31.9,32.9 30.7,32.3 28.6,31.5 L28.6,34.1 C29.2,34.2 30.2,34.3 30.9,34.5 L30.9,40 L19,40 L19,34.5 C19.6,34.3 20.3,34.2 20.9,34.1 L20.9,18.3 C20.3,18.2 19.7,18.0 19.0,17.8 L19.0,12.4 L28.6,12.4 L28.6,14.7 C30.2,13.5 32.3,12 34.8,12 L35.4,12 Z"/>
+    </symbol>
+    <symbol id="logo" viewBox="0 0 296 61">
+      <path fill="currentColor" fill-rule="evenodd" d="M106.1,9.9 C112.0,9.9 116.4,13.9 116.4,24.0 L116.4,36.4 C116.4,44.5 111.4,48.2 105.5,48.2 L104.5,48.2 C99.8,48.2 97.5,46.9 93.7,45.6 L93.7,50.3 C94.9,50.5 96.7,50.7 97.9,51.0 L97.9,61 L76,61 L76,51.0 C77.2,50.7 78.4,50.5 79.5,50.3 L79.5,21.5 C78.5,21.3 77.2,21.0 76.0,20.6 L76.0,10.8 L93.7,10.8 L93.7,14.9 C96.7,12.7 100.6,9.9 105.1,9.9 L106.1,9.9 Z M199.7,10.8 L199.7,29.3 C199.7,33.3 200.0,34.3 203.1,34.3 L204.0,34.3 C205.3,34.3 206.7,33.9 208.3,33.1 L208.3,21.5 C207.3,21.3 206.0,21.0 204.6,20.6 L204.6,10.8 L222.4,10.8 L222.4,46.0 C222.4,55.8 216.7,60.9 205.9,60.9 L202.7,60.9 C196.8,60.9 191.5,59.5 186.9,56.5 L186.9,47.9 L198.4,47.9 L198.7,49.2 C199.2,50.4 200.4,50.7 202.9,50.7 L204.8,50.7 C206.7,50.7 208.3,49.8 208.3,46.8 L208.3,43.2 C205.0,44.8 200.8,46.2 196.3,46.2 L195.3,46.2 C188.4,46.2 185.6,43.2 185.6,35.9 L185.6,21.5 C184.5,21.3 183.3,21.0 181.9,20.6 L181.9,10.8 L199.7,10.8 Z M245.8,9.9 C257.2,9.9 262.4,14.6 262.4,24.8 L262.4,33.2 L239.8,33.2 L239.8,35.4 C239.8,38.1 241.6,39.1 243.6,39.1 L246.0,39.1 C248.1,39.1 249.3,38.4 249.8,36.6 L250.2,34.8 L261.4,34.8 L261.4,44.3 C256.9,47.2 251.7,48.6 246.3,48.6 L243.7,48.6 C230.5,48.6 225.8,44.0 225.8,31.4 L225.8,25.5 C225.8,14.8 231.5,9.9 243.5,9.9 L245.8,9.9 Z M166.0,9.9 C173.8,9.9 178.6,15.1 178.6,23.2 L178.6,36.8 C179.7,37.1 180.9,37.3 182.3,37.7 L182.3,47.5 L164.5,47.5 L164.5,43.1 C161.6,45.6 158.2,48.2 153.7,48.2 L152.7,48.2 C146.7,48.2 142.4,47.7 142.4,37.7 L142.4,35.7 C142.4,27.9 147.0,26.9 152.5,26.4 L153.0,26.3 C153.1,26.3 153.2,26.3 153.3,26.3 C158.0,25.8 160.9,25.6 164.5,25.3 L164.5,23.8 C164.5,21.2 163.2,20.0 160.5,20.0 C159.5,20.0 157.6,20.1 156.4,20.2 L155.9,23.2 L145.3,23.2 L145.3,11.4 C150.8,10.4 157.7,9.9 162.6,9.9 L166.0,9.9 Z M136.3,0 L136.3,37.0 C137.5,37.2 138.8,37.4 140.0,37.7 L140.0,47.6 L118.6,47.6 L118.6,37.7 C119.8,37.4 121.1,37.2 122.2,37.0 L122.2,10.6 C121.1,10.4 119.9,10.2 118.7,9.8 L118.7,0 L136.3,0 Z M296,10.0 L296,23.2 C292.6,23.4 289.6,23.5 287.1,23.8 C285.5,23.8 284.2,24.1 282.8,25.1 L282.8,37.0 C284.0,37.2 285.2,37.4 286.7,37.7 L286.7,47.6 L265.1,47.6 L265.1,37.7 C266.3,37.4 267.5,37.2 268.7,37.0 L268.7,21.5 C267.6,21.3 266.4,21.0 265.1,20.6 L265.1,10.8 L282.8,10.8 L282.8,17.1 C285.0,14.2 287.3,10.0 291.8,10.0 L296,10.0 Z M164.5,30.7 C163.2,30.9 161.4,31.2 159.5,31.7 C157.4,32.1 156.6,32.9 156.6,34.4 L156.6,35.8 C156.6,37.3 157.4,38.0 159.3,38.0 L160.1,38.0 C161.5,38.0 163.3,37.2 164.5,36.3 L164.5,30.7 Z M99.1,21.9 L98.1,21.9 C96.8,21.9 95.1,22.3 93.7,23.2 L93.7,36.3 C95.3,37.0 96.6,37.2 98.1,37.2 L98.9,37.2 C102.0,37.2 102.3,36.3 102.3,30.7 L102.3,28.1 C102.3,22.9 102.1,21.9 99.1,21.9 Z M245.8,19.0 L243.9,19.0 C241.4,19.0 239.8,20.4 239.8,22.7 L239.8,25.8 L249.7,25.8 L249.7,22.5 C249.7,20.3 248.1,19.0 245.8,19.0 Z"/>
+      <use href="#pshield" x="0" y="0" width="57" height="60"/>
+    </symbol>
+  </defs>
+</svg>
+
+<div class="topbar">
+  <div class="wrap bar">
+    <svg class="logo" viewBox="0 0 296 61" role="img" aria-label="Player"><use href="#logo"/></svg>
+    <a class="tag-cta" href="#kovetkezo-lepesek">Beszéljük át →</a>
+  </div>
+  <nav class="toc" aria-label="A kézikönyv fejezetei">
+    <div class="wrap"><div class="toc-track">
+      <a href="#bevezeto">Bevezető</a>
+      <a href="#identitas"><b>01</b>Identitás</a>
+      <a href="#hangnem"><b>02</b>Hangnem</a>
+      <a href="#celcsoport"><b>03</b>Célcsoport</a>
+      <a href="#pillerek"><b>04</b>Pillérek</a>
+      <a href="#nyelv"><b>05</b>Nyelv</a>
+      <a href="#social"><b>06</b>Social</a>
+      <a href="#hirdetoi"><b>07</b>Hirdetői</a>
+      <a href="#vizualis"><b>08</b>Vizuális</a>
+      <a href="#portfolio"><b>09</b>Portfólió</a>
+      <a href="#aranyszabalyok"><b>10</b>Aranyszabályok</a>
+      <a href="#irany-2027"><b>11</b>2027</a>
+      <a href="#kovetkezo-lepesek"><b>12</b>Következő lépések</a>
+    </div></div>
+  </nav>
+</div>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="grid2">
+      <div>
+        <div class="eyebrow">Kommunikációs kézikönyv · belső javaslat · 2027</div>
+        <h1>Nem megmondjuk, hogyan kell férfinak lenni. <em>Megmutatjuk, mennyi izgalmas dolog van a világban.</em></h1>
+        <p class="lede">Javaslat a Player egységes hangjára és a 2027-es kommunikációs irányra: ki a Player, hogyan beszél, kinek, miről, melyik platformon, és hogyan lesz az online férfimagazinból felismerhető, aktív lifestyle közösségi márka.</p>
+      </div>
+      <svg class="art" viewBox="0 0 440 400" role="img" aria-label="A Player hat tartalmi pillére magazinborítókként, a P-pajzs körül">
+        <defs>
+          <linearGradient id="g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FF5A2A"/><stop offset="1" stop-color="#D63000"/></linearGradient>
+          <linearGradient id="g2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3D4053"/><stop offset="1" stop-color="#262838"/></linearGradient>
+          <linearGradient id="g3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#A3205E"/><stop offset="1" stop-color="#6E1240"/></linearGradient>
+          <linearGradient id="g4" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#B7CDD1"/><stop offset="1" stop-color="#8FA9AE"/></linearGradient>
+          <linearGradient id="g5" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#C8B6CF"/><stop offset="1" stop-color="#9E89A6"/></linearGradient>
+          <linearGradient id="g6" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E8736F"/><stop offset="1" stop-color="#C44749"/></linearGradient>
+        </defs>
+        <g font-family="Space Grotesk, sans-serif" font-weight="700">
+          <g transform="translate(18 70) rotate(-9)"><rect width="128" height="168" fill="url(#g5)"/><rect y="132" width="128" height="36" fill="#120419" opacity=".85"/><text x="12" y="156" fill="#fff" font-size="16">Kultúra</text><circle cx="64" cy="62" r="30" fill="none" stroke="#120419" stroke-width="6"/><circle cx="64" cy="62" r="8" fill="#120419"/></g>
+          <g transform="translate(286 52) rotate(8)"><rect width="128" height="168" fill="url(#g4)"/><rect y="132" width="128" height="36" fill="#120419" opacity=".85"/><text x="12" y="156" fill="#fff" font-size="16">Tech</text><rect x="34" y="30" width="60" height="80" rx="8" fill="none" stroke="#120419" stroke-width="6"/><rect x="54" y="98" width="20" height="4" fill="#120419"/></g>
+          <g transform="translate(30 220) rotate(5)"><rect width="128" height="160" fill="url(#g6)"/><rect y="124" width="128" height="36" fill="#120419" opacity=".85"/><text x="12" y="148" fill="#fff" font-size="16">Életmód</text><path d="M38 40h52l-6 52a20 20 0 0 1-40 0z" fill="none" stroke="#120419" stroke-width="6"/><path d="M90 52h10a12 12 0 0 1 0 24h-12" fill="none" stroke="#120419" stroke-width="6"/></g>
+          <g transform="translate(276 214) rotate(-6)"><rect width="134" height="166" fill="url(#g3)"/><rect y="130" width="134" height="36" fill="#120419" opacity=".85"/><text x="12" y="154" fill="#fff" font-size="16">Kaland</text><path d="M14 108 L52 46 L72 76 L88 56 L122 108 Z" fill="#FFE9E1" opacity=".9"/><path d="M52 46 L60 59 L44 59 Z" fill="#fff"/></g>
+          <g transform="translate(118 18) rotate(-3)"><rect width="200" height="150" fill="url(#g2)"/><rect y="114" width="200" height="36" fill="#120419"/><text x="14" y="138" fill="#fff" font-size="17">Autó</text><path d="M22 88 C24 70 40 64 60 62 L86 44 C96 38 120 38 136 44 L160 62 C174 64 182 72 182 88 Z" fill="#FF3900"/><path d="M92 50 L130 50 L146 62 L84 62 Z" fill="#A1BABF"/><circle cx="62" cy="90" r="14" fill="#120419" stroke="#B6A3BD" stroke-width="4"/><circle cx="148" cy="90" r="14" fill="#120419" stroke="#B6A3BD" stroke-width="4"/></g>
+          <g transform="translate(148 236) rotate(2)"><rect width="150" height="140" fill="url(#g1)"/><rect y="104" width="150" height="36" fill="#120419"/><text x="12" y="128" fill="#fff" font-size="16">Sport</text><path d="M28 72 L58 30 L84 52 L112 22 L126 36" fill="none" stroke="#fff" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/><circle cx="58" cy="30" r="7" fill="#120419"/></g>
+          <g transform="translate(176 150)"><ellipse cx="44" cy="96" rx="40" ry="8" fill="#000" opacity=".35"/><use href="#pshield" width="88" height="92"/></g>
+        </g>
+      </svg>
+    </div>
+
+    <div class="meta">
+      <div>Címzett<b>Gergő, Player Media Group</b></div>
+      <div>Készítette<b>Maróti Katalin, social media manager</b></div>
+      <div>Keltezés<b>2026. december</b></div>
+      <div>Státusz<b>Javaslat, egyeztetésre</b></div>
+    </div>
+
+    <div class="statstrip">
+      <div class="s"><div class="n">8</div><div class="l">hangnemi tulajdonság</div></div>
+      <div class="s"><div class="n">6</div><div class="l">tartalmi pillér</div></div>
+      <div class="s hot"><div class="n">5</div><div class="l">csatorna, saját szereppel</div></div>
+      <div class="s"><div class="n">7</div><div class="l">kérdés minden posztolás előtt</div></div>
+      <div class="s"><div class="n">3</div><div class="l">márka, három nézőpont</div></div>
+    </div>
+  </div>
+</header>
+
+<section id="bevezeto">
+  <div class="wrap">
+    <div class="letter">
+      <p>Szia Gergő!</p>
+      <p>Az elmúlt időszakban sokat gondolkodtam azon, hogyan tudnánk a Player hangját még felismerhetőbbé tenni, úgy, hogy közben megmaradjon az, ami miatt az olvasóink szeretnek minket. Ebből lett ez a kézikönyv.</p>
+      <p>A kiindulópont a kiadói pozicionálásunk, <strong>„A férfi legjobb oldala”</strong>, ami a szórakoztatásra, a tájékozottságra és a minőségi időtöltésre épül. Ezt nem lecserélném, hanem kiegészíteném egy modernebb, közösség- és élményközpontú iránnyal. Összeszedtem, ki a Player, hogyan beszél, kinek szól, miről ír, melyik csatornán mi a dolga, és mit jelent mindez a szponzorált tartalmakra és a képi világra.</p>
+      <p>A végén leírtam azt is, szerintem merre érdemes mennünk 2027-ben. Örülnék, ha átbeszélhetnénk, és ha az irány tetszik, szívesen viszem tovább a csapattal.</p>
+      <p style="margin-bottom:0">Üdv:</p>
+      <div class="sig">Maróti Katalin</div>
+      <div class="sigsub">Social media manager · Player Media Group</div>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="dark">
+      <svg class="shield-bg" viewBox="0 0 57 60" aria-hidden="true"><use href="#pshield"/></svg>
+      <div class="eyebrow">Ha a Player egy ember lenne</div>
+      <p class="big">Az a barátunk lenne, aki szinte mindenhez hozzá tud szólni, <em>akivel jó leülni egy sörre,</em> akinek mindig van egy érdekes története, és aki képes saját magán is nevetni.</p>
+      <div class="cols">
+        <div><h3>Ami marad</h3><p><strong>A férfi legjobb oldala.</strong> Szórakoztatás, tájékozottság, minőségi időtöltés: ez a Player alapja, és jól működik.</p></div>
+        <div><h3>Ami hozzájön</h3><p><strong>Közösség és élmény.</strong> A Player ne csak cikkeket adjon, hanem okot arra, hogy kipróbálj, megnézz, továbbmesélj valamit, és ott legyél.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="identitas" style="padding-top:12px">
+  <div class="wrap">
+    <div class="sec-head"><span class="num">01</span><h2>Márkaidentitás</h2></div>
+    <p class="lead-p">Egy intelligens, humoros, kíváncsi, karakteres és önazonos férfimagazin hangja, amely nem kioktat, hanem kinyitja a világot.</p>
+    <div class="three">
+      <div class="card"><div class="k">Küldetés</div><h3>Szórakoztatni, inspirálni, informálni</h3><p>…és élményekre ösztönözni a közönséget.</p></div>
+      <div class="card hot"><div class="k">Márkaígéret</div><h3>Mindennap mutatunk valamit</h3><p>amit érdemes tudni, látni, kipróbálni vagy továbbmesélni.</p></div>
+      <div class="card"><div class="k">Márkaszemélyiség</div><h3>A barát, akinek mindig van egy sztorija</h3><p>Hozzá tud szólni szinte mindenhez, és saját magán is tud nevetni.</p></div>
+    </div>
+  </div>
+</section>
+
+<hr class="divider">
+
+<section id="hangnem">
+  <div class="wrap">
+    <div class="sec-head"><span class="num">02</span><h2>Tone of voice: így szól a Player</h2></div>
+    <p class="lead-p">Nyolc tulajdonság, és mindegyikhez egy mondat arról, mit jelent a gyakorlatban.</p>
+    <div class="traits" id="traits"></div>
+    <div class="notbut" id="notbut"></div>
+  </div>
+</section>
+
+<hr class="divider">
+
+<section id="celcsoport">
+  <div class="wrap">
+    <div class="sec-head"><span class="num">03</span><h2>Kinek szólunk</h2></div>
+    <p class="lead-p">Elsődlegesen a modern, aktív, széles érdeklődési körű férfiaknak. A kommunikáció férfiközpontú, de nem kizárólag férfiaknak szól.</p>
+    <div class="aud">
+      <div>
+        <div class="dots" id="dots" aria-label="Szemléltetés: a közönség nagyobb része férfi, de a megszólítás az érdeklődésre épül"></div>
+        <div class="legend">Szemléltetés, nem mért adat: a követőket az érdeklődésük, és nem kizárólag a nemük alapján szólítjuk meg.</div>
+      </div>
+      <ul>
+        <li><b>Érdeklődnek</b> az autók, a sport, a technológia és a kultúra iránt.</li>
+        <li><b>Szeretnek új dolgokat</b> kipróbálni.</li>
+        <li><b>Értékelik a minőséget,</b> de nem feltétlenül a luxust keresik.</li>
+        <li><b>Nyitottak</b> az önfejlesztésre.</li>
+        <li><b>Szeretnek</b> szórakozni, tájékozódni és véleményt alkotni.</li>
+        <li><b>Fontos számukra</b> az élményszerzés és a közösség.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<hr class="divider">
+
+<section id="pillerek">
+  <div class="wrap">
+    <div class="sec-head"><span class="num">04</span><h2>Hat tartalmi pillér</h2></div>
+    <p class="lead-p">A pillérek a player.hu mostani rovataira épülnek, így nem új struktúra kell, hanem élesebb fókusz.</p>
+    <div class="pillars" id="pillars"></div>
+  </div>
+</section>
+
+<hr class="divider">
+
+<section id="nyelv">
+  <div class="wrap">
+    <div class="sec-head"><span class="num">05</span><h2>Nyelvi és stilisztikai irányelvek</h2></div>
+    <p class="lead-p">Tegezünk, röviden és lendületesen írunk, és inkább egy jó felütéssel nyerünk, mint három jelzővel.</p>
+    <div class="chips" id="chips"></div>
+    <div class="vs" id="vs"></div>
+    <p class="note">A jobb oldali oszlop szándékosan áll régi betűvel: <span>így hangzik az, ami nem Player.</span></p>
+  </div>
+</section>
+
+<hr class="divider">
+
+<section id="social">
+  <div class="wrap">
+    <div class="sec-head"><span class="num">06</span><h2>Social media: önálló médiatermék, nem terjesztőcsatorna</h2></div>
+    <p class="lead-p">A social felületek dolga nem pusztán a cikkek terjesztése. Önálló médiatermékként és közösségi térként is működniük kell, csatornánként más szereppel.</p>
+    <div class="route" id="route"></div>
+    <div class="video">
+      <div class="clock">
+        <div class="k" style="color:#fff">Videós kommunikáció</div>
+        <div class="n">3<small>mp</small></div>
+        <p>Ennyi idő alatt kell érdeklődést teremtenünk.</p>
+      </div>
+      <ol>
+        <li><b>Legyen saját álláspontunk</b> vagy személyes tapasztalatunk.</li>
+        <li><b>A műsorvezető személyiséget ad,</b> nem csak információt közöl.</li>
+        <li><b>Ne csak bemutassuk, próbáljuk is ki</b> a dolgokat.</li>
+        <li><b>Merjünk hibázni,</b> és megmutatni a kevésbé tökéletes pillanatokat.</li>
+        <li><b>A videó önmagában is adjon értéket,</b> ne csak egy cikkre irányítson.</li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<hr class="divider">
+
+<section id="hirdetoi">
+  <div class="wrap">
+    <div class="sec-head"><span class="num">07</span><h2>Hirdetői és szponzorált kommunikáció</h2></div>
+    <div class="shield">
+      <div class="seal"><svg viewBox="0 0 57 60" aria-hidden="true"><use href="#pshield"/></svg></div>
+      <div>
+        <h3>Ugyanaz a mérce, mint az organikus tartalomnál</h3>
+        <p class="intro" style="margin:0">A kereskedelmi tartalomnak ugyanazt a szerkesztőségi és kommunikációs minőséget kell hoznia. Ez a hirdetőnek is jobb: a Player hangján elmondott történetre figyel a közönség.</p>
+        <ul>
+          <li><b>Történetet építünk</b>a termék köré.</li>
+          <li><b>Valós élethelyzetben</b>mutatjuk be a terméket vagy szolgáltatást.</li>
+          <li><b>Nincs mechanikus szlogenismétlés</b>a reklámüzenetet a mi nyelvünkre fordítjuk.</li>
+          <li><b>Megőrizzük a Player hangját</b>szponzorált tartalomban is.</li>
+          <li><b>Egyértelmű jelölés</b>a fizetett együttműködéseknél.</li>
+          <li><b>Érték a követőnek</b>nem csak a hirdetőnek.</li>
+        </ul>
+      </div>
+    </div>
+    <p class="quote">Nem eladni akarunk mindenáron, hanem megmutatni, miért lehet valami érdekes a közönségünk számára.</p>
+  </div>
+</section>
+
+<hr class="divider">
+
+<section id="vizualis">
+  <div class="wrap">
+    <div class="sec-head"><span class="num">08</span><h2>Vizuális kommunikáció</h2></div>
+    <p class="lead-p">Karakteres, kontrasztos, valós. A képi világ ugyanazt mondja, mint a szöveg: kipróbáltuk, ott voltunk, és van róla véleményünk.</p>
+    <div class="two">
+      <div class="box"><h4>Ezt keressük</h4><ul>
+        <li>Dinamikus kompozíciók</li>
+        <li>Karakteres, kontrasztos képi világ</li>
+        <li>Valós helyszínek és élethelyzetek</li>
+        <li>Természetes, hiteles szereplők</li>
+        <li>Határozott, könnyen olvasható tipográfia</li>
+        <li>Kevés, de hangsúlyos grafikai elem</li>
+        <li>Dokumentarista és filmszerű videós megoldások</li>
+        <li>Egységes arculat a visszatérő tartalomsorozatokhoz</li>
+      </ul></div>
+      <div class="box neg"><h4>Ezt kerüljük</h4><ul>
+        <li>Túlságosan steril megjelenés</li>
+        <li>Stockfotós képek</li>
+        <li>Erőltetetten luxusorientált vizualitás</li>
+        <li>Sztereotip férfimagazinos megjelenés</li>
+      </ul></div>
+    </div>
+  </div>
+</section>
+
+<hr class="divider">
+
+<section id="portfolio">
+  <div class="wrap">
+    <div class="sec-head"><span class="num">09</span><h2>A Player helye a portfólióban</h2></div>
+    <p class="lead-p">Három márka, három karakter. Ugyanazt a témát három különböző nézőpontból dolgozhatjuk fel, és így nem egymás elől visszük el az olvasót.</p>
+    <div class="angle">
+      <svg id="angle" viewBox="0 0 900 230" role="img" aria-label="Egy új autó, három nézőpont: Player a vezetési élmény, Roadster a design, Rakéta a technológiai innováció">
+        <g font-family="Space Grotesk, sans-serif">
+          <text x="120" y="30" text-anchor="middle" font-family="IBM Plex Sans Condensed, sans-serif" font-weight="600" font-size="15" fill="var(--steel)">EGY ÚJ AUTÓ</text>
+          <path d="M30 150 C32 126 54 118 80 116 L112 92 C126 84 156 84 176 92 L206 116 C222 118 232 130 232 150 Z" fill="var(--ink)"/>
+          <path d="M120 98 L168 98 L188 116 L110 116 Z" fill="var(--sea)"/>
+          <circle cx="82" cy="152" r="18" fill="var(--bg)" stroke="var(--ink)" stroke-width="6"/>
+          <circle cx="190" cy="152" r="18" fill="var(--bg)" stroke="var(--ink)" stroke-width="6"/>
+          <path d="M250 128 C330 128 330 48 420 48" fill="none" stroke="var(--red)" stroke-width="4"/>
+          <path d="M250 128 L420 128" fill="none" stroke="var(--lav)" stroke-width="4"/>
+          <path d="M250 128 C330 128 330 208 420 208" fill="none" stroke="var(--sea)" stroke-width="4"/>
+          <circle cx="250" cy="128" r="7" fill="var(--ink)"/>
+          <g><rect x="430" y="24" width="440" height="48" fill="var(--night)"/><text x="448" y="54" fill="#FF3900" font-weight="700" font-size="20">Player</text><text x="540" y="54" fill="#fff" font-size="18">a vezetési élmény</text></g>
+          <g><rect x="430" y="104" width="440" height="48" fill="var(--bg2)"/><text x="448" y="134" fill="var(--ink)" font-weight="700" font-size="20">Roadster</text><text x="560" y="134" fill="var(--muted)" font-size="18">a design</text></g>
+          <g><rect x="430" y="184" width="440" height="44" fill="var(--bg2)"/><text x="448" y="212" fill="var(--ink)" font-weight="700" font-size="20">Rakéta</text><text x="540" y="212" fill="var(--muted)" font-size="18">a technológiai innováció</text></g>
+        </g>
+      </svg>
+    </div>
+    <div class="brands">
+      <div class="brand me"><div class="nm">Player</div><div class="ch">Vagány · közvetlen · humoros · élményorientált</div><p>Kipróbálja, beleül, elmeséli, milyen volt.</p><div class="car">Egy új autónál: <b>a vezetési élmény</b></div></div>
+      <div class="brand"><div class="nm">Roadster</div><div class="ch">Kifinomult · inspiráló · esztétikus · értékcentrikus</div><p>A formát, az anyagot és az ízlést mutatja meg.</p><div class="car">Egy új autónál: <b>a design</b></div></div>
+      <div class="brand"><div class="nm">Rakéta</div><div class="ch">Kíváncsi · ismeretterjesztő · innovatív · jövőorientált</div><p>Elmagyarázza, mi van a motorháztető alatt, és mi jön ezután.</p><div class="car">Egy új autónál: <b>a technológiai innováció</b></div></div>
+    </div>
+  </div>
+</section>
+
+<hr class="divider">
+
+<section id="aranyszabalyok">
+  <div class="wrap">
+    <div class="sec-head"><span class="num">10</span><h2>Az aranyszabályok: hét kérdés publikálás előtt</h2></div>
+    <p class="lead-p">Egy egyszerű szűrő, amit mindenki használhat a szerkesztőségben és a social csapatban, posztolás előtt.</p>
+    <ol class="rules">
+      <li>Érdekes ez a közönségünk számára?</li>
+      <li>Adunk vele valamilyen értéket?</li>
+      <li>Felismerhető benne a Player saját hangja?</li>
+      <li>Hiteles és tényszerű a tartalom?</li>
+      <li>Van benne olyan gondolat, amit érdemes továbbmesélni?</li>
+      <li>Mi magunk is megnéznénk, elolvasnánk vagy megosztanánk?</li>
+      <li class="wide">Ösztönöz valamilyen reakcióra, beszélgetésre vagy élményre?</li>
+    </ol>
+  </div>
+</section>
+
+<section id="irany-2027" style="padding-top:0">
+  <div class="wrap">
+    <div class="dark">
+      <svg class="shield-bg" viewBox="0 0 57 60" aria-hidden="true"><use href="#pshield"/></svg>
+      <div class="eyebrow">11 · A 2027-es irány</div>
+      <p class="big">Az online férfimagazinból <em>jól felismerhető, aktív férfi lifestyle közösségi márka.</em></p>
+      <div class="shift"><span class="from">Online férfimagazin</span><span class="ar">→</span><span class="to">Aktív lifestyle közösségi márka</span></div>
+      <div class="levers">
+        <div class="lever"><div class="k">01</div><h3>Saját videós formátumok</h3><p>Sorozatok, amik önmagukban is megállnak, egységes arculattal.</p></div>
+        <div class="lever"><div class="k">02</div><h3>Visszatérő műsorvezetők</h3><p>Arcok, akikhez a közönség visszajár, mert személyiséget adnak.</p></div>
+        <div class="lever"><div class="k">03</div><h3>Autós és sportos élménytartalmak</h3><p>Nem bemutatjuk, hanem kipróbáljuk. Spoiler: néha nehéz.</p></div>
+        <div class="lever"><div class="k">04</div><h3>Player Quiz Night</h3><p>Offline események, ahol a közönség személyesen is találkozik a márkával.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="kovetkezo-lepesek">
+  <div class="wrap">
+    <div class="sec-head"><span class="num">12</span><h2>Javasolt következő lépések</h2></div>
+    <ol class="steps">
+      <li><b>Közös átbeszélés.</b><p>Egy rövid egyeztetés arról, mi tetszik, mit látsz másképp, és mi illeszkedik a kiadó terveihez.</p></li>
+      <li><b>Véglegesítés a csapattal.</b><p>A kézikönyvet a szerkesztőséggel és a social csapattal közösen élesítjük, hogy a mindennapi munkában is használható legyen.</p></li>
+      <li><b>Egy-két pilot a 2027-es irányból.</b><p>Például egy saját videós sorozat vagy egy első Player Quiz Night, hogy legyen kézzelfogható tapasztalatunk, mielőtt nagyobb léptékben építkezünk.</p></li>
+    </ol>
+    <p class="note">Ez a kézikönyv a Player jelenlegi nyilvános kommunikációja és a kiadói márkapozicionálás alapján összeállított <span>stratégiai javaslat</span>, nem a kiadó jóváhagyott, hivatalos belső dokumentuma.</p>
+    <div class="closing">
+      <a class="btn" href="#bevezeto">Vissza a bevezetőhöz</a>
+      <div class="contact">Kapcsolattartó: Maróti Katalin · social media manager · Player Media Group</div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <svg class="logo" viewBox="0 0 296 61" role="img" aria-label="Player" style="height:30px"><use href="#logo"/></svg>
+    <div class="fn">Kommunikációs kézikönyv · belső javaslat · 2026</div>
+  </div>
+</footer>
+
+<button class="totop" type="button" aria-label="Vissza az oldal tetejére"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
+
+<script>
+{
+const T=[["Közvetlen","Partnerként beszélünk az olvasóhoz."],["Intelligens","Érdekes és értékes információt adunk át, közérthetően."],["Humorérzékkel bíró","Szeretjük az iróniát, a szarkazmust és az öniróniát."],["Karakteres","Merünk véleményt alkotni."],["Könnyed","Komolyabb témákról is befogadhatóan beszélünk."],["Kíváncsi","Nyitottak vagyunk az újdonságokra és a szokatlan élményekre."],["Hiteles","Nem állítunk olyat, amit nem tudunk alátámasztani."],["Vagány","Merünk eltérni a megszokottól, de nem erőltetjük a lazaságot."]];
+document.getElementById('traits').innerHTML=T.map((t,i)=>`<div class="trait"><div class="i">${String(i+1).padStart(2,'0')}</div><div class="t">${t[0]}</div><p>${t[1]}</p></div>`).join('');
+const N=[["Férfias","macsó"],["Humorosan provokatív","sértő"],["Minőségi","elitista"],["Tájékozott","kioktató"]];
+document.getElementById('notbut').innerHTML=N.map(n=>`<div class="nb"><div class="yes">${n[0]},</div><div class="no">de nem <s>${n[1]}</s>.</div></div>`).join('');
+const D=document.getElementById('dots');let h='';for(let i=0;i<40;i++)h+=`<i class="${i%10===3||i===17||i===26||i===38?'f':(i===0?'r':'')}"></i>`;D.innerHTML=h;
+const ic={
+ car:'<path d="M10 70 C12 56 24 52 38 50 L56 36 C64 32 82 32 92 36 L110 50 C120 52 128 58 128 70 Z" fill="rgba(255,255,255,.2)"/><circle cx="40" cy="72" r="10" fill="rgba(255,255,255,.35)"/><circle cx="100" cy="72" r="10" fill="rgba(255,255,255,.35)"/>',
+ sport:'<path d="M14 80 L44 34 L72 58 L100 22 L130 44" fill="none" stroke="rgba(255,255,255,.35)" stroke-width="10" stroke-linejoin="round" stroke-linecap="round"/>',
+ tech:'<rect x="44" y="14" width="56" height="80" rx="9" fill="none" stroke="rgba(255,255,255,.35)" stroke-width="8"/><circle cx="72" cy="82" r="4" fill="rgba(255,255,255,.35)"/>',
+ life:'<path d="M36 26h60l-7 50a23 23 0 0 1-46 0z" fill="none" stroke="rgba(18,4,25,.3)" stroke-width="8"/><path d="M96 38h10a12 12 0 0 1 0 24h-14" fill="none" stroke="rgba(18,4,25,.3)" stroke-width="8"/>',
+ kult:'<circle cx="72" cy="52" r="34" fill="none" stroke="rgba(18,4,25,.3)" stroke-width="9"/><circle cx="72" cy="52" r="9" fill="rgba(18,4,25,.3)"/>',
+ kaland:'<path d="M8 96 L54 30 L76 60 L96 38 L140 96 Z" fill="rgba(255,255,255,.22)"/><path d="M54 30 L64 44 L44 44 Z" fill="rgba(255,255,255,.4)"/>'};
+const P=[["Autó","Autó és mobilitás","Autótesztek, motorsport, Forma–1, különleges járművek, autós kultúra és technológiai újdonságok.","#120419","car","#fff"],
+["Sport","Sport és aktív életmód","Sporthírek, sportolói történetek, kihívások, különböző sportágak kipróbálása.","#FF3900","sport","#fff"],
+["Tech","Tech és innováció","Kütyük, mesterséges intelligencia, gaming és a mindennapjainkat alakító technológiák.","#323544","tech","#fff"],
+["Életmód","Életmód","Gasztronómia, öltözködés, utazás, párkapcsolatok, egészség, személyes fejlődés és design.","#A1BABF","life","#120419"],
+["Kult","Kultúra és szórakozás","Filmek, sorozatok, zene, kvízek, humor, érdekességek és popkultúra.","#B6A3BD","kult","#120419"],
+["Kaland","Kaland és élmények","Bakancslistás programok, események, különleges helyszínek és személyes tapasztalatok.","#8D194F","kaland","#fff"]];
+document.getElementById('pillars').innerHTML=P.map(p=>`<div class="pil" style="background:${p[3]};color:${p[5]}"><svg viewBox="0 0 144 104" aria-hidden="true">${ic[p[4]]}</svg><div class="nav">Rovat: ${p[0]}</div><h3>${p[1]}</h3><p>${p[2]}</p></div>`).join('');
+const C=["<b>Tegező</b> kommunikáció","<b>Rövid,</b> lendületes, természetes mondatok","<b>Erős,</b> figyelemfelkeltő felütések","Hétköznapi, de <b>igényes</b> szóhasználat","Helyzetkomikum és <b>önirónia</b>","Szleng, <b>ha indokolt</b>","Angol kifejezés, ha <b>természetesen illik</b>","<b>Visszafogott</b> emojihasználat"];
+document.getElementById('chips').innerHTML=C.map(c=>`<span class="chip">${c}</span>`).join('');
+const V=[["Ezt az autót nehéz lesz racionális érvekkel megmagyarázni.","Ismerd meg ezt a lenyűgöző prémium gépjárművet!"],["Kipróbáltuk, hogy tényleg olyan nehéz-e. Spoiler: az.","Egy felejthetetlen sportélményben volt részünk."],["Nem állítjuk, hogy szükséged van rá. Azt viszont megértjük, ha szeretnél egyet.","Egy igazi férfi kelléktárából ez sem hiányozhat."],["Tíz kérdés, amiből az első három után még nagyon magabiztos leszel.","Teszteld tudásodat fantasztikus kvízünkkel!"],["Ennél rosszabb helyen is el tudnánk tölteni egy hétvégét.","Lélegzetelállító helyszínre kalauzolunk el benneteket."]];
+document.getElementById('vs').innerHTML='<div class="row head"><div class="pl">Player-stílus</div><div>Kerülendő</div></div>'+V.map(v=>`<div class="row"><div class="yes">${v[0]}</div><div class="old">${v[1]}</div></div>`).join('');
+const R=[["Facebook","Beszélgetés","Aktuális hírek, érdekességek, véleményindító témák, cikkajánlók."],["Instagram","Vizualitás","Erős képi világ, lifestyle, autók, saját gyártású videók, lapozós tartalmak."],["TikTok","Személyesség","Humor, trendek, kísérletek, kihívások, gyors és személyes videók."],["YouTube","Mélység","Mélyebb autótesztek, interjúk, sportkihívások és saját videós sorozatok."],["Offline események","Közösség","Közösségépítés, kvízestek, sportprogramok és márkaélmények."]];
+document.getElementById('route').innerHTML=R.map(r=>`<div class="stop"><div class="wp">${r[1]}</div><h3>${r[0]}</h3><p>${r[2]}</p></div>`).join('');
+
+const links=[...document.querySelectorAll('.toc a')],secs=links.map(a=>document.querySelector(a.getAttribute('href'))),track=document.querySelector('.toc-track'),btn=document.querySelector('.totop');
+let cur=-1,tick=false;
+function upd(){tick=false;const y=scrollY+150;let idx=-1;secs.forEach((s,i)=>{if(s&&s.offsetTop<=y)idx=i});if(innerHeight+scrollY>=document.body.scrollHeight-4)idx=secs.length-1;
+ if(idx!==cur){links.forEach((a,i)=>a.classList.toggle('active',i===idx));cur=idx;if(idx>=0){const a=links[idx];track.scrollTo({left:a.offsetLeft-track.clientWidth/2+a.clientWidth/2,behavior:'smooth'})}}
+ btn.classList.toggle('show',scrollY>700)}
+addEventListener('scroll',()=>{if(!tick){tick=true;requestAnimationFrame(upd)}},{passive:true});
+addEventListener('resize',upd);upd();
+btn.addEventListener('click',()=>scrollTo({top:0,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'}));
+}
+</script>
+
+</body>
+</html>
